@@ -1,0 +1,316 @@
+    1  mkdir clase4
+    2  ls -l
+    3  cd clase4/
+    4  pwd
+    5  history
+    6  cd ..
+    7  pwd
+    8  ssh-keygen
+    9  ssh-keygenssh-keygen
+   10  ssh-keygen
+   11  ssh-keygen-t ed25519
+   12  ssh-keygen -t ed25519
+   13  ls -la
+   14  cd ssh
+   15  ls -l
+   16  cd .ssh
+   17  ls -l
+   18  cd ssh
+   19  cd .ssh
+   20  cat id_ed25519 
+   21  cat id_ed25519.pub
+   22  cd ..
+   23  ssh-keygen , 
+   24  pwd
+   25  ls . l
+   26  ls -l
+   27  cd clase4
+   28  ls -l
+   29  tree
+   30  sudo apt update
+   31  sudo apt install tree
+   32  tree
+   33  cd ..
+   34  pwd
+   35  tree
+   36  ls -l
+   37  mkdir clase 5
+   38  ls -l
+   39  mkdir clase5
+   40  ls -l
+   41  cd clase5
+   42  ls -l
+   43  mkdir practica
+   44  ls -l
+   45  cd practica
+   46  ls -l
+   47  touch practica1.txt
+   48  ls -l
+   49  cp practica1.txt practica2.txt
+   50  ls -l
+   51  rm practica1.txt 
+   52  ls -l
+   53  mv practica2.txt /home/vagrant/clase5/
+   54  cd ..
+   55  ls -l
+   56  rmdir practica/
+   57  ls -l
+   58  mkdir facturas pedidos
+   59  tree
+   60  mkdir -p clientes/{facturas,pedidos}
+   61  tree
+   62  mkdir p
+   63  ls -l
+   64  rm p
+   65  rmdir p
+   66  ls -l
+   67  mkdir -p {clientes,proveedores}/{facturas,pedidos}
+   68  tree
+   69  mkdir -p contactos/{clientes,proveedores}/{facturas,pedidos}
+   70  tree
+   71  mkdir -p Valentukonis_2/contactos/{clientes,proveedores}/{facturas,pedidos}
+   72  tree
+   73  mkdir -p Valentukonis_2/{mama{hijo1,hijo2,hijo3},papa/{hijo{1..3,ahijado}}
+   74  tree
+   75  rm Valentukonis_2/{mama{hijo1,hijo2,hijo3},papa/{hijo{1..3,ahijado}}
+   76  cd ..
+   77  sudo grouoadd alumnos
+   78  ssh-keygen -t ed25519
+   79  cat $HOME/.ssh/*.pub
+   80  d
+   81  cd
+   82  mkdir repogit
+   83  cd repogit
+   84  git clone git@github.com:TomasValentukonis/TP_AySO.git
+   85  cd TP_AySO/
+   86  pwd
+   87  ls -l
+   88  cat /etc/os-release
+   89  man grep
+   90  grep HOME_URL /etc/os-release
+   91  grep home_url /etc/os-release 
+   92  grep -i home_url /etc/os-release
+   93  grep -i home_url /etc/os-release > datos_url.txt
+   94  whoami
+   95  echo “Usuario=$(whoami)” > datos_usuario.txt
+   96  git add.
+   97  git add .
+   98  git config --global user.email "tomasvalentu@gmail.com"
+   99  git config --global user.name "TomasValentukonis"
+  100  git commit -m "ADD: agregado 1er
+  101  ejercicio sobre datos_usuarios.txt"
+  102  git status
+  103  git push
+  104  grep "model name" /proc/cpuinfo | head -n1 >> datos_usuario.txt
+  105  git add datos_usuario.txt
+  106  git commit -m "feat: Añadiendo información de CPU"
+  107  cat <<EOF >> README.md
+  108  Alumno: Tu Nombre
+  109  División: Tu División
+  110  Turno: Tu Turno
+  111  cd
+  112  EOF
+  113  cat <<EOF >> README.md
+  114  Alumno: Tomas
+  115  Division: 113
+  116  Turno: Mañana
+  117  EOF
+  118  git add README.md datos_usuarios.txt
+  119  git add README.md datos_usuario.txt
+  120  git commit -m "ADD: Añadiendo Readme y datos de usuario"
+  121  git push
+  122  cd
+  123  mkdir -p {materia1,materia2}/uni{1..3}
+  124  echo 'mkdir -p {materia1,materia2}/uni{1..3}' > script_dir.sh
+  125  chmod +x script_dir.sh
+  126  git add .
+  127  cd repogit
+  128  git add .
+  129  cd TP_AySO/
+  130  git add .
+  131  git commit -m "ADD: Añadiendo script"
+  132  echo 'mkdir -p {materia1,materia2}/uni{1..3}' > script_dir.sh
+  133  chmod +x script_dir.sh
+  134  git add .
+  135  git commit -m "ADD: Añadiendo script"
+  136  git push
+  137  history -a
+  138  cp .bash_history Historial_comandos_Valentukonis.txt
+  139  cd repogit
+  140  p  p
+  141  cp ~/.bash_history Historial_comandos_Valentukonis.txt
+  142  ls
+  143  git add .
+  144  git commit -m "ADD:
+  145  EOF
+  146  :q!
+  147  cd repogit
+  148  lslslslslllaaddddd .-m------m          DHistorial de comandos de ApellidoHistorial de comandos de ApellidoHistorial de comandos de ApellidoHistorial de comandos de ApellidoHistorial de comandos de ApellidoHistorial de coma-      DDDDDDDDDDDDDDD ooommmmmmmmmmaa_VVnuuukukuudooandddtu
+  149  ls
+  150  gitgigDDDD:::::idmm
+  151  git commit -m "ADD: Historial de comandos de Valentukonis"git push
+  152  t   sgitgitgitggggs
+  153  git pushvagrant halt
+  154  cd repogit
+  155  cd TP_AySO/
+  156  git status
+  157  git commit -m "ADD: historial de comandos de Valentukonis"
+  158  git push
+  159  ls -l
+  160  cd repogit
+  161  cd TP_AySO/
+  162  ls -l
+  163  tree
+  164  cd
+  165  tree
+  166  ls -l
+  167  vagrant halt
+  168  exit
+  169  pwd
+  170  ls -l
+  171  cd repogit/
+  172  cd TP_AySO/
+  173  ls -l
+  174  cat datos_url.txt
+  175  cat script_dir.sh 
+  176  cd
+  177  tree
+  178  exit
+  179  ls - l
+  180  ls -l
+  181  ls -l /home
+  182  groupadd Alumnos
+  183  useradd -m -s /bin/bash -c "Alumno pepe" -G Alumnos pepe
+  184  groupadd Alumnos
+  185  sudo groupadd Alumnos
+  186  useradd -m -s /bin/bash -c "Alumno pepe" -G Alumnos pepe
+  187  sudo useradd -m -s /bin/bash -c "Alumno pepe" -G Alumnos pepe
+  188  sudo passwd pepe
+  189  su - pepe
+  190  mkdir clase8
+  191  ls -l
+  192  cd clase8
+  193  echo "linea1" practica1.txt
+  194  echo "linea2" practica2.txt
+  195  echo "linea1" > practica1.txt
+  196  echo "linea2" > practica2.txt
+  197  ls -l
+  198  pwd
+  199  chmod 600 practica1.txt 
+  200  ls -l
+  201  chmod 444 practica2.txt
+  202  ls -l
+  203  sudo echo "Nueva linea" >>practica2.txt
+  204  chmod 644 practica2.txt
+  205  echo "Nueva linea" >>practica2.txt 
+  206  cat practica2.txt 
+  207  cd ..
+  208  ls -l
+  209  chmod -R clase8/
+  210  chmod -R 777 clase8/
+  211  ls -l
+  212  cd clase8
+  213  ls -l
+  214  chmod 666 *.txt
+  215  vim script1.sh
+  216  ls -l
+  217  cat script1.sh 
+  218  exit
+  219  cd repogit/
+  220  sudo apt update
+  221  sudo apt install ansible -y
+  222  sudo apt list --installed |grep ansible
+  223  sudo apt list --installed |grep git
+  224  ls -la
+  225  ls -l .ssh/
+  226  cd
+  227  ls -la
+  228  ls -l .ssh/
+  229  cat /home/vagrant/.ssh/authorized_keys 
+  230  cat /home/vagrant/.ssh/id_ed25519.pub >> /home/vagrant/.ssh/authorized_keys 
+  231  ip address
+  232  hostname -I
+  233  curl ifconfig.me
+  234  ssh vagrant@181.46.136.237
+  235  w
+  236  exit
+  237  ssh vagrant@192.168.56.2
+  238  w
+  239  vagrant halt
+  240  vagrant healt
+  241  exit
+  242  cd repogit/
+  243  ls
+  244  cd UTN-FRA_SO_onBording/
+  245  cd
+  246  cd repogit/
+  247  git clone https://github.com/upszot/UTN-FRA_SO_Ansible.git
+  248  ls -l
+  249  cd UTN-FRA_SO_Ansible/
+  250  ls -l
+  251  cd ejemplo_01
+  252  ls -l
+  253  cat inventory
+  254  car playbook.yml 
+  255  cat playbook.yml 
+  256  ansible-playbook -i inventory playbook.yml
+  257  cd..
+  258  cd ..
+  259  cd ejemplo_02
+  260  ls -l
+  261  ansible-playbook -i inventory playbook.yml
+  262  cat /var/www/html/index.html 
+  263  curl localhost:80
+  264  vim /var/www/html/index.html 
+  265  cd
+  266  cd repogit/
+  267  cd UTN-FRA_SO_Ansible/
+  268  cd ejemplo_03
+  269  ls -l
+  270  cd role_ejemplo1/
+  271  ld -l
+  272  ls -l
+  273  exit
+  274  git clone https://github.com/TomasValentukonis/TP2_Valentukonis_Tomas.git
+  275  cd TP2_Valentukonis_Tomas/
+  276  la -la
+  277  cd
+  278  exit
+  279  lsblk
+  280  sudo fdisk /dev/sdd
+  281  free
+  282  free -h
+  283  sudo mkswap /dev/sdd1
+  284  sudo fdisk /dev/sdd
+  285  free
+  286  free -h
+  287  sudo mkswap /dev/sdd1
+  288  free -h
+  289  sudo swapon /dev/sdd1
+  290  free -h
+  291  sweapon -s
+  292  swapon -s
+  293  sudo fdisk /dev/sdc
+  294  sudo wipefs -a /dev/sdc1
+  295  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+  296  pvs
+  297  sudo pvs
+  298  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+  299  sudo vgs
+  300  sudo pvs
+  301  sudo vgcreate vg_web /dev/sdc2
+  302  sudo pvs
+  303  sudo lvcreate -L 1G vg_web -n lv_web1
+  304  sudo lvcreate -L 512M vg_web -n lv_web2
+  305  sudo lvcreate -L 512M vg_web -n lv_web3
+  306  sudo lvs
+  307  sudo pvs
+  308  sudo fdisk -l
+  309  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+  310  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+  311  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+  312  cd TP2_Valentukonis_Tomas/
+  313  sudo pvs > pvs.txt
+  314  sudo vgs > vgs.txt
+  315  sudo lvs > lvs.txt
+  316  history > historial_lvm.txt
